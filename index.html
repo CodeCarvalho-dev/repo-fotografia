@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ensaio & Arte • Agência de fotografia</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">📸 <span>Ensaio&Arte</span></div>
+      <div class="nav-links">
+        <a href="#">Início</a>
+        <a href="#servicos">Ensaios</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#depoimentos">Clientes</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <button class="btn-contato-header" id="headerContatoBtn">Agendar</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-badge">desde 2023</span>
+          <h1>momentos que <strong>viram arte</strong> <br>em cada clique</h1>
+          <p class="hero-desc">Ensaios autorais, casamentos, retratos e campanhas. Conte sua história através das lentes da nossa agência.</p>
+          <div class="cta-group">
+            <button class="btn-primario" id="heroContatoBtn">Quero fotografar <i class="fas fa-arrow-right"></i></button>
+            <button class="btn-secundario" id="portfolioBtn">Ver portfólio</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://rotaamsterdam.com.br/wp-content/uploads/2019/09/Screenshot-2019-09-28-at-20.19.50.png" alt="fotógrafa profissional em ação">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="servicos">
+      <div class="container">
+        <div class="section-tag">o que oferecemos</div>
+        <h2 class="section-title">tipos de ensaio</h2>
+        <div class="cards">
+          <div class="card"><i class="fas fa-heart"></i><h3>Casamento</h3><p>Registro emocional e espontâneo do seu dia.</p></div>
+          <div class="card"><i class="fas fa-users"></i><h3>Retrato & família</h3><p>Sessões descontraídas em estúdio ou externas.</p></div>
+          <div class="card"><i class="fas fa-briefcase"></i><h3>Branding & moda</h3><p>Fotos profissionais para marcas e portfolios.</p></div>
+          <div class="card"><i class="fas fa-plane"></i><h3>Destinos</h3><p>Ensaios em viagens nacionais e internacionais.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <div class="section-tag">projetos recentes</div>
+        <h2 class="section-title">portfólio criativo</h2>
+        <div class="galeria">
+          <div class="grid-item"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&auto=format" alt="retrato"><div class="overlay"><span>ensaio pessoal</span><h4>Luiza, 2025</h4></div></div>
+          <div class="grid-item"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&auto=format" alt="casamento"><div class="overlay"><span>wedding</span><h4>Rê + Igor</h4></div></div>
+          <div class="grid-item"><img src="https://images.unsplash.com/photo-1581403341630-a6e0b9d2d257?w=600&auto=format" alt="gestante"><div class="overlay"><span>maternidade</span><h4>Clara</h4></div></div>
+          <div class="grid-item"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format" alt="beauty"><div class="overlay"><span>beauty</span><h4>Ana thereza</h4></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="depoimentos">
+      <div class="container">
+        <div class="section-tag">feedback</div>
+        <h2 class="section-title">quem confia na gente</h2>
+        <div class="depo-wrapper">
+          <div class="depo-card"><i class="fas fa-quote-right"></i><div class="depo-text">"Profissionalismo e sensibilidade. As fotos do meu casamento superaram qualquer expectativa."</div><div class="cliente"><div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1494790108777-466fd3afa77b?w=100&auto=format')"></div><div class="info"><h5>Juliana P.</h5><p>noiva</p></div></div></div>
+          <div class="depo-card"><i class="fas fa-quote-right"></i><div class="depo-text">"Equipe criativa, deixou todos à vontade. As fotos ficaram incríveis, exatamente como sonhamos."</div><div class="cliente"><div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format')"></div><div class="info"><h5>Thiago M.</h5><p>ensaio de casal</p></div></div></div>
+          <div class="depo-card"><i class="fas fa-quote-right"></i><div class="depo-text">"Contratei para um ensaio de moda e o resultado foi um editorial de revista. Recomendo demais!"</div><div class="cliente"><div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=100&auto=format')"></div><div class="info"><h5>Carolina L.</h5><p>modelo</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato">
+      <div class="container">
+        <div class="contato-duplo">
+          <div class="info-contato">
+            <span class="section-tag" style="text-align:left;">vamos conversar</span>
+            <h2>solicite um orçamento sem compromisso</h2>
+            <div class="detalhes">
+              <p><i class="fas fa-phone-alt"></i> (11) 99999-9999</p>
+              <p><i class="fas fa-envelope"></i> ola@ensaioearte.com.br</p>
+              <p><i class="fas fa-map-marker-alt"></i> São Paulo / Rio / online</p>
+            </div>
+            <div class="redes">
+              <i class="fab fa-instagram"></i>
+              <i class="fab fa-facebook"></i>
+              <i class="fab fa-behance"></i>
+              <i class="fab fa-pinterest"></i>
+            </div>
+          </div>
+          <div class="form-contato">
+            <form id="formContato">
+              <div class="input-group">
+                <input type="text" id="nome" placeholder="seu nome completo" required>
+              </div>
+              <div class="input-group">
+                <input type="email" id="email" placeholder="melhor e-mail" required>
+              </div>
+              <div class="input-group">
+                <select id="interesse" required>
+                  <option value="" disabled selected>tipo de ensaio</option>
+                  <option>Casamento</option>
+                  <option>Retrato / Família</option>
+                  <option>Branding / Moda</option>
+                  <option>Ensaio em destino</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <textarea id="mensagem" rows="3" placeholder="conte um pouco sobre a sua ideia..."></textarea>
+              </div>
+              <button type="submit" class="btn-enviar">enviar mensagem <i class="fas fa-paper-plane"></i></button>
+              <div id="toastMsg" class="toast">✅ Recebemos seu contato! Em breve responderemos.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 CodeCarvalho by Gabriele Carvalho. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
